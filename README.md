@@ -1,7 +1,5 @@
 # Buy Right — FLIP-101
 
-**Live course:** https://amrin22.github.io/FLIP/
-
 **Property Selection Standards for Your First Flip**
 A branching, scenario-based e-learning module built in the style of Articulate Storyline 360 for F.L.I.P — Females Leveraging Investment Properties.
 
